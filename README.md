@@ -27,24 +27,26 @@ It is designed to simulate a real-world frontend task, focusing on layout precis
 
 ## 🧱 Tech Stack
 
-- HTML5  
-- CSS3  
-- Bootstrap  
-- JavaScript  
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
 
 ---
 
 ## 📁 Project Structure
+
+```text
 tailwebs-html-css-bootstrap/
 │
 ├── index.html
 ├── css/
-│ └── style.css
+│   └── style.css
 ├── js/
-│ └── main.js
+│   └── main.js
 ├── assets/
-│ └── images/
-
+│   └── images/
+```
 
 ---
 
@@ -55,3 +57,10 @@ tailwebs-html-css-bootstrap/
 ```bash
 git clone https://github.com/Pavanvallabhareddy2024/tailwebs-html-css-bootstrap.git
 cd tailwebs-html-css-bootstrap
+```
+
+---
+
+## ℹ️ Note on Image Assets
+
+Initially used https://placeholder.com as requested, but image CDN was not consistently accessible in deployment/network tests. Replaced with local static assets for reliability while preserving responsive layout, spacing, and section structure.
